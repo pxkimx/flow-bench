@@ -33,6 +33,8 @@ Prism link and the checks on the right. Light and dark looks are built in.
   and analyses made in Prism redraw from the new numbers. A dated backup is kept each time.
 - **Tutorial**: a built-in page for people who have never analysed flow data: from raw files to gates, a graph
   and a table, with a diagram and the reason for each step, and the papers the advice comes from.
+  It is also on the web: [paul-h-kim.com/tools/flow-bench-tutorial](https://paul-h-kim.com/tools/flow-bench-tutorial)
+  (built from the app's own text and diagrams by `scripts/make_web_tutorial.py`).
 - **Also**: a PDF report (settings, checks, statistics, every plot of every study file), an Excel workbook,
   Gating-ML 2.0 export of the gates, and project files.
 
